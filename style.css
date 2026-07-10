@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.app-container{
+    width:420px;
+    height:700px;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+}
+
+header{
+    background:#2563eb;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:20px;
+}
+
+.avatar img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid white;
+}
+
+.info h2{
+    font-size:22px;
+}
+
+#status{
+    font-size:14px;
+    color:#b9ffb9;
+    margin-top:5px;
+}
+
+main{
+    flex:1;
+    background:#f3f4f6;
+    padding:15px;
+    overflow-y:auto;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.my-message{
+    background:#2563eb;
+    color:white;
+    padding:12px 15px;
+    border-radius:15px 15px 5px 15px;
+    margin-left:auto;
+    max-width:75%;
+    animation:show .3s;
+}
+
+.bot-message{
+    background:white;
+    color:#111;
+    padding:12px 15px;
+    border-radius:15px 15px 15px 5px;
+    margin-right:auto;
+    max-width:75%;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    animation:show .3s;
+}
+
+.my-message b,
+.bot-message b{
+    display:block;
+    text-align:right;
+    font-size:11px;
+    margin-top:5px;
+    opacity:.7;
+}
+
+footer{
+    display:flex;
+    gap:10px;
+    padding:15px;
+    border-top:1px solid #ddd;
+    position:relative;
+    background:white;
+}
+
+#error-toast{
+    position:absolute;
+    top:-25px;
+    left:15px;
+    color:red;
+    font-size:14px;
+    display:none;
+}
+
+input{
+    flex:1;
+    padding:12px 15px;
+    border:2px solid #2563eb;
+    border-radius:25px;
+    outline:none;
+    font-size:15px;
+}
+
+button{
+    padding:12px 18px;
+    border:none;
+    border-radius:25px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+button:disabled{
+    background:gray;
+    cursor:not-allowed;
+}
+
+@keyframes show{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
